@@ -102,3 +102,15 @@ button {
 button:hover {
   color: #90c0d1;
 }
+
+.app-buttons {
+  position: relative;
+  top: 50px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.app-buttons button {
+  position: static;
+}
